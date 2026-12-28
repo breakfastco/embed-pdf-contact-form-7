@@ -171,8 +171,9 @@ if ( ! class_exists( 'Embed_PDF_CF7_Form_Tag' ) ) {
 		 * @return string
 		 */
 		protected function sanitize_pdf_url( $url ) {
-			$url = is_string( $url ) ? esc_url_raw( trim( $url ), array( 'http', 'https' ) ) : '';
-			return filter_var( $url, FILTER_VALIDATE_URL ) ? $url : '';
+			$url = is_string( $url ) ? trim( $url ) : '';
+			// Validate first because esc_url_raw() adds http:// to anything without a protocol.
+			return filter_var( $url, FILTER_VALIDATE_URL ) ? esc_url_raw( $url, array( 'http', 'https' ) ) : '';
 		}
 
 		/**

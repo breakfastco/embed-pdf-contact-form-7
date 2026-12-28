@@ -55,7 +55,7 @@ npm run build
 * `scale:1.5` sets the initial zoom level, from 0.25 to 10. The default is 1.
 * `show_all_pages` stacks pages vertically instead of showing one at a time.
 * `class:my-class` adds a CSS class to the viewer.
-* `default:get` loads the PDF URL found in a query string parameter that has the same name as the form-tag, like `?pdf-1=https://example.com/file.pdf`. The URL in the form-tag is used when the parameter is missing.
+* `default:get` loads the PDF URL found in a query string parameter that has the same name as the form-tag, like `?pdf-1=https://example.com/file.pdf`. The URL in the form-tag is used when the parameter is missing or is not a URL.
 * `default:shortcode_attr` loads the PDF URL found in an attribute of the form's shortcode. Contact Form 7 requires [a code snippet](https://contactform7.com/getting-default-values-from-shortcode-attributes/) to allow the attribute.
 
 Do not put the form-tag inside a label element. Browsers press the first button in a label when the label is clicked.
