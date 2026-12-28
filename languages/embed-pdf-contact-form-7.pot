@@ -1,0 +1,168 @@
+# Copyright (C) 2026 Breakfast
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-28T18:04:49+00:00\n"
+"Project-Id-Version: Embed PDF for Contact Form 7 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/embed-pdf-contact-form-7\n"
+"X-Domain: embed-pdf-contact-form-7\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: embed-pdf-contact-form-7.php:3
+msgid "Embed PDF for Contact Form 7"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: embed-pdf-contact-form-7.php:4
+msgid "https://breakfastco.xyz/embed-pdf-contact-form-7/"
+msgstr ""
+
+#. Description of the plugin
+#: embed-pdf-contact-form-7.php:5
+msgid "Add-on for Contact Form 7. Provides a PDF Viewer form-tag."
+msgstr ""
+
+#. Author of the plugin
+#: embed-pdf-contact-form-7.php:6
+msgid "Breakfast"
+msgstr ""
+
+#. Author URI of the plugin
+#: embed-pdf-contact-form-7.php:7
+msgid "https://breakfastco.xyz"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-form-tag.php:95
+msgid "Pages:"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-form-tag.php:101
+msgid "Previous"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-form-tag.php:102
+msgid "Next"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-form-tag.php:103
+msgid "Page:"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-form-tag.php:122
+msgid "Zoom Out"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-form-tag.php:123
+msgid "Zoom In"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:49
+msgid "PDF viewer"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:67
+msgid "PDF viewer form-tag generator"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:68
+msgid "Generates a form-tag for a PDF viewer."
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:74
+msgid "PDF"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:75
+#: js/form-editor.js:107
+msgid "Choose PDF"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:80
+msgid "Initial Scale"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:82
+msgid "Loading too small to read? Increase this value to zoom in."
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:85
+msgid "Pages"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:86
+msgid "Show all pages"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:87
+msgid "Stacks pages vertically instead of showing one at a time."
+msgstr ""
+
+#. translators: %s: mail-tag corresponding to the form-tag
+#: includes/class-embed-pdf-cf7-tag-generator.php:99
+#, php-format
+msgid "To include the URL of the PDF in the email, insert the corresponding mail-tag %s into the email template."
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:169
+#: js/form-editor.js:159
+msgid "The download failed"
+msgstr ""
+
+#: includes/class-embed-pdf-cf7-tag-generator.php:185
+msgid "The download failed because the file is not a PDF"
+msgstr ""
+
+#. translators: 1. An external URL.
+#: includes/class-embed-pdf-cf7-tag-generator.php:199
+#, php-format
+msgid "Downloaded from %s by Embed PDF for Contact Form 7"
+msgstr ""
+
+#. translators: 1. An error message.
+#: includes/class-embed-pdf-cf7-tag-generator.php:220
+#, php-format
+msgid "The download failed with error \"%s\""
+msgstr ""
+
+#: js/field-pdf-viewer.js:130
+msgid "PDF Viewer Error:"
+msgstr ""
+
+#: js/field-pdf-viewer.js:135
+msgid "Troubleshooting →"
+msgstr ""
+
+#: js/form-editor.js:59
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: js/form-editor.js:74
+msgid "No file exists at the provided URL."
+msgstr ""
+
+#: js/form-editor.js:83
+msgid "Learn about CORS →"
+msgstr ""
+
+#: js/form-editor.js:85
+msgid "Only PDFs hosted by this website and other websites listing this website in a CORS header ‘Access-Control-Allow-Origin’ can load in the viewer."
+msgstr ""
+
+#: js/form-editor.js:94
+msgid "Download PDF into Media Library"
+msgstr ""
+
+#: js/form-editor.js:103
+msgid "Sorry, you do not have access to the Media Library."
+msgstr ""
+
+#: js/form-editor.js:109
+msgid "Load"
+msgstr ""
