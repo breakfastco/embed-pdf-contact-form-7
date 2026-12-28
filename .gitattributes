@@ -1,0 +1,6 @@
+# Files that stay out of the plugin zip made with git archive.
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.npmrc export-ignore
+# WordPress.org serves these from the SVN assets folder.
+/assets export-ignore
