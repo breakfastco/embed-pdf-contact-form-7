@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1544" height="500" viewBox="0 0 1544 500">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#063c4b"/><stop offset="1" stop-color="#02202b"/></linearGradient>
+<linearGradient id="skin" gradientUnits="userSpaceOnUse" x1="740" y1="0" x2="1350" y2="120"><stop offset="0" stop-color="#0fa0a8"/><stop offset="1" stop-color="#075064"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#02202b" stop-opacity="0"/><stop offset=".72" stop-color="#02202b" stop-opacity=".62"/><stop offset="1" stop-color="#02202b" stop-opacity=".85"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset=".3" stop-color="#02202b" stop-opacity="0"/><stop offset=".85" stop-color="#02202b" stop-opacity=".85"/></linearGradient>
+</defs>
+<rect width="1544" height="500" fill="url(#bg)"/>
+<path d="M330 -62 l1500 1170 H-1400 Z" fill="#074858"/><path d="M339 -12 l1500 1170 H-1400 Z" fill="#08566a"/><path d="M348 38 l1500 1170 H-1400 Z" fill="#08667a"/><path d="M357 88 l1500 1170 H-1400 Z" fill="#097789"/><path d="M366 138 l1500 1170 H-1400 Z" fill="#0b8a98"/><path d="M375 188 l1500 1170 H-1400 Z" fill="#0fa0a8"/><path d="M384 238 l1500 1170 H-1400 Z" fill="#18bab8"/>
+<rect width="1544" height="500" fill="url(#fade)"/>
+<rect width="1544" height="500" fill="url(#shade)"/>
+<g transform="translate(0 6) rotate(-7 760 170)">
+<path d="M700 36 H1050 C1110 36 1130 52 1160 66 S1230 92 1290 92 H1352 V238 H1290 C1230 238 1200 278 1130 278 H700 V230 H1010 V220 H700 V164 H1010 V154 H700 V98 H1010 V88 H700 Z" fill="url(#skin)" stroke="#7dffe0" stroke-width="4" stroke-linejoin="miter"/><path d="M1384 86 H1900 V244 H1384 Z" fill="#06303d" stroke="#7dffe0" stroke-width="4" stroke-linejoin="miter"/><path d="M1340 68 H1392 V262 H1340 Z" fill="#0b8a98" stroke="#7dffe0" stroke-width="4" stroke-linejoin="miter"/><path d="M580 14 H784 L850 80 V304 H580 Z" fill="#04303d" stroke="#7dffe0" stroke-width="4" stroke-linejoin="round"/><path d="M784 14 V80 H850 Z" fill="#7dffe0" stroke="#7dffe0" stroke-width="4" stroke-linejoin="round"/><path d="M614 64 H754" stroke="#18bab8" stroke-width="8"/><path d="M614 98 H754" stroke="#18bab8" stroke-width="8"/><path d="M614 132 H816" stroke="#18bab8" stroke-width="8"/><path d="M614 166 H816" stroke="#18bab8" stroke-width="8"/><path d="M614 200 H816" stroke="#18bab8" stroke-width="8"/><path d="M614 234 H816" stroke="#18bab8" stroke-width="8"/><path d="M614 268 H750" stroke="#18bab8" stroke-width="8"/><path d="M1190 250 H1130 C1050 250 1040 206 960 206 H748 V144 H960 C1050 144 1070 128 1150 128" fill="url(#skin)" stroke="#7dffe0" stroke-width="4" stroke-linejoin="miter"/>
+</g>
+<text x="1512" y="447" text-anchor="end" font-family="Helvetica" font-weight="bold" font-size="104" letter-spacing="-3.6" fill="#d6fff4">Embed PDF for Contact Form 7</text>
+</svg>

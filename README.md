@@ -1,3 +1,5 @@
+![Embed PDF for Contact Form 7](assets/banner-1544x500.jpg)
+
 # embed-pdf-contact-form-7
 WordPress plugin. Add-on for Contact Form 7. Provides a PDF Viewer form-tag.
 
