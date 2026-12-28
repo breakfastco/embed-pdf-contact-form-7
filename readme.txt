@@ -69,6 +69,13 @@ Browsers only allow it if the other website lists yours in a CORS header. Press 
 Please create an [Issue on Github](https://github.com/breakfastco/embed-pdf-contact-form-7/issues) or Support Topic on wordpress.org.
 
 
+== Screenshots ==
+
+1. Screenshot of a PDF embedded in a Contact Form 7 form.
+1. Screenshot of a PDF viewer form-tag in the Contact Form 7 form editor. The PDF viewer button above the form template creates it.
+1. Screenshot of the form-tag generator showing the PDF viewer settings.
+
+
 == Changelog ==
 
 = 1.0.0 =
