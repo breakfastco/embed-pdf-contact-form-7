@@ -49,17 +49,3 @@ if ( ! function_exists( 'embed_pdf_contact_form_7_init' ) ) {
 		}
 	}
 }
-
-if ( ! function_exists( 'embed_pdf_contact_form_7_load_textdomain' ) ) {
-	// Add compatibility with language packs.
-	add_action( 'init', 'embed_pdf_contact_form_7_load_textdomain' );
-
-	/**
-	 * Loads translated strings.
-	 *
-	 * @return void
-	 */
-	function embed_pdf_contact_form_7_load_textdomain() {
-		load_plugin_textdomain( 'embed-pdf-contact-form-7', false, dirname( plugin_basename( EMBED_PDF_CONTACT_FORM_7_PATH ) ) . '/languages' );
-	}
-}
