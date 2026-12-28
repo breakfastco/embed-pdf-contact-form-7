@@ -1,0 +1,87 @@
+/* Light grey border and background to contrast controls and document */
+.wpcf7 .epdf-viewer{
+	border: 1px solid #eaeaea;
+	background-color: #f9f9f9;
+	color: #333;
+	margin: 1em 0;
+	padding: 1em;
+}
+.wpcf7 .epdf-container{
+	overflow: auto; /* Allow scrolling to see PDFs larger than the display viewport */
+}
+/* Border around the actual PDF */
+.wpcf7 canvas.epdf{
+	border: 1px solid #e6e6e6;
+	max-width: none; /* Themes limit this to 100%, which prevents zooming in */
+	width: auto;
+}
+
+/* Viewers showing all pages */
+.wpcf7 .epdf-stacked canvas{
+	display: block;
+	border: 1px solid #e6e6e6;
+	max-width: none;
+}
+.wpcf7 .epdf-stacked canvas + canvas{
+	margin-top: 1em;
+}
+
+/* Contact Form 7 has no button styles to match */
+.wpcf7 .epdf-controls-container button.epdf-button{
+	background-color: #eee;
+	border: 1px solid #ddd;
+	color: #333;
+	cursor: pointer;
+	font-size: 0.9em;
+	font-weight: 400;
+	line-height: 1.5;
+	margin: 0;
+	padding: 10px 15px;
+}
+.wpcf7 .epdf-controls-container button.epdf-button:hover,
+.wpcf7 .epdf-controls-container button.epdf-button:active,
+.wpcf7 .epdf-controls-container button.epdf-button:focus{
+	background-color: #ddd;
+	border: 1px solid #ccc;
+}
+.wpcf7 .epdf-controls-container button.epdf-button:disabled{
+	background-color: #eee;
+	border: 1px solid #ddd;
+	cursor: default;
+	opacity: 0.5;
+}
+
+/* Space between controls and the top of the PDF */
+.wpcf7 .epdf-controls-container{
+	padding-bottom: .95em;
+	line-height: 3em; /* If the controls wrap to multiple lines */
+}
+/* Space between buttons and "Page: 1 / 2" */
+.wpcf7 .epdf-controls-container span.paging{
+	padding-left: 1em;
+	padding-right: 1em;
+}
+
+/**
+ * Target mobile at 700px because our Zoom Out button will wrap before Zoom In
+ * at 480px.
+ * Wrap the "Page: 1 / 2" on smaller screens so it splits the buttons. Make the
+ * buttons all the same width and spread as wide as allowed.
+ */
+@media (max-width: 700px ) {
+	.wpcf7 .epdf-controls-container span.paging{
+		padding-left: .3em;
+	}
+
+	.wpcf7 .epdf-controls-container span.zoom,
+	.wpcf7 .epdf-controls-container span.page{
+		display: flex;
+		justify-content: space-between;
+		gap: 1em;
+	}
+	.wpcf7 .epdf-controls-container span.zoom button,
+	.wpcf7 .epdf-controls-container span.page button{
+		flex-grow: 1;
+		flex-basis: 40%;
+	}
+}
